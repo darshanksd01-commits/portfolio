@@ -14,6 +14,16 @@ app.post("/contact", (req, res) => {
         email,
         message
     };
+    app.get("/messages", (req, res) => {
+    const fs = require("fs");
+
+    if (!fs.existsSync("messages.json")) {
+        return res.json([]);
+    }
+
+    const messages = JSON.parse(fs.readFileSync("messages.json"));
+    res.json(messages);
+});
 
     let messages = [];
 
