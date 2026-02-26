@@ -123,3 +123,31 @@ footer {
         width: 90%;
     }
 }
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.stats div {
+  text-align: center;
+}
+html {
+  scroll-behavior: smooth;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.hero-image img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
