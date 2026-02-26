@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #111;
+    position: sticky;
+    top: 0;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero span {
+    color: yellow;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin: 10px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+}
+
+.section {
+    padding: 60px 100px;
+    text-align: center;
+}
+
+.skill {
+    margin: 20px 0;
+}
+
+.bar {
+    width: 100%;
+    background: #222;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.progress {
+    height: 10px;
+    background: #ff512f;
+    border-radius: 5px;
+}
+
+.project-card {
+    background: #1c1c1c;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 10px;
+    margin: 10px 0;
+}
+
+footer {
+    padding: 20px;
+    background: #111;
+    text-align: center;
+}
+
+@media(max-width:768px){
+    .section {
+        padding: 40px 20px;
+    }
+    form, .project-card {
+        width: 90%;
+    }
+}
