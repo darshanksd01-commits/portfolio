@@ -14,16 +14,8 @@ app.post("/contact", (req, res) => {
         email,
         message
     };
-    app.get("/messages", (req, res) => {
+
     const fs = require("fs");
-
-    if (!fs.existsSync("messages.json")) {
-        return res.json([]);
-    }
-
-    const messages = JSON.parse(fs.readFileSync("messages.json"));
-    res.json(messages);
-});
 
     let messages = [];
 
@@ -32,10 +24,21 @@ app.post("/contact", (req, res) => {
     }
 
     messages.push(newMessage);
-
     fs.writeFileSync("messages.json", JSON.stringify(messages, null, 2));
 
     res.json({ success: true });
+});
+
+// 👇 THIS MUST BE OUTSIDE
+app.get("/messages", (req, res) => {
+    const fs = require("fs");
+
+    if (!fs.existsSync("messages.json")) {
+        return res.json([]);
+    }
+
+    const messages = JSON.parse(fs.readFileSync("messages.json"));
+    res.json(messages);
 });
 
 const PORT = process.env.PORT || 3000;
